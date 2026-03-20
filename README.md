@@ -1,2 +1,3 @@
-# pro-docs-site-eqeo
-Automated issue comment bot repository
+# Pro Docs Site Eqeo
+
+Automated issue comment bot repository.
